@@ -1,0 +1,26 @@
+services:          # 컨테이너를 정의 하겟다
+  nginx-web:   # 지금 작성하는 compose서비스명
+    image: nginx
+    container_name: web-server
+    ports:
+      - "8080:80"
+    volumes:
+      - ./html:/usr/share/nginx/html
+
+
+# student:
+#   name: kim
+#   age: 45
+
+# fruits:     배열 표시
+#   - apple
+#   - banana
+#   - tomato
+
+# # 나 주석이야
+# students:        "student" : [ { "name"= "kim","age"=20}]
+#   - name: kim
+#     age: 20
+#docker compose up -d
+
+

@@ -1,0 +1,13 @@
+services:
+  spring:
+    build: ./spring
+    container_name: spring-server2
+  nginx:
+    image: nginx
+    container_name: nginx-server2
+    ports:
+      - "9000:80"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    depends_on:
+      - spring

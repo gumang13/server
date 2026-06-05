@@ -1,0 +1,32 @@
+# MySQL data volume (binary data, socket files, lock files)
+mysql-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java / Spring
+target/
+build/
+*.class
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Env files (may contain secrets)
+.env
+.env.local
